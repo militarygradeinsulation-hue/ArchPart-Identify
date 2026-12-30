@@ -1,0 +1,7 @@
+{
+  "name": "PartScanner AI",
+  "description": "Instantly identify electronic components, mechanical parts, and tools using advanced visual AI analysis. Capture or upload an image to get specifications, datasheets, and usage info.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
